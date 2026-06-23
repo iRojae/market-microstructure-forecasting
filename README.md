@@ -32,6 +32,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 pytest
 python scripts/build_features.py
+python scripts/train_baseline.py
 ```
 
 The sample script uses synthetic LOB snapshots to demonstrate the current feature pipeline.
@@ -39,11 +40,11 @@ The sample script uses synthetic LOB snapshots to demonstrate the current featur
 ## Roadmap
 
 - [x] Repository scaffolding and feature module stubs
+- [x] Baseline Ridge model with walk-forward validation on synthetic data
 - [ ] Integrate real LOB data source
-- [ ] Add baseline forecasting models
-- [ ] Implement walk-forward validation
+- [ ] Add second model and compare information coefficient
 - [ ] Add transaction-cost-aware backtesting
-- [ ] Document results and evaluation metrics
+- [ ] Document results and evaluation metrics in README
 
 ## Author
 
