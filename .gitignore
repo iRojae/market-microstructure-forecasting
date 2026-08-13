@@ -7,3 +7,8 @@ data/raw/
 *.csv
 *.parquet
 .ipynb_checkpoints/
+results/*.json
+results/*.csv
+!results/fi2010_h2_metrics.csv
+!results/fi2010_h2_details.json
+!results/model_selection.csv
